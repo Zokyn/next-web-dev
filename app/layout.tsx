@@ -24,6 +24,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <div className="nav">
+        <div>Index</div>
+        <div>Posts</div>
+        <div>Notes</div>
+      </div>
       <body className={`${geistSans.variable} ${geistMono.variable}`}>
         {children}
       </body>
