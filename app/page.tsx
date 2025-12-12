@@ -5,17 +5,14 @@ export default function Home() {
   return (
     <div className={styles.page}>
       <main className={styles.main}>
-        <div>
-          <h1>Web Dev Blog</h1>
+        <div className="h-max">
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sit
+            adipisci, recusandae ducimus rerum labore minus delectus odit
+            sapiente porro voluptates doloribus nostrum rem ex, incidunt
+            accusamus similique. Laborum, illo corrupti!
+          </p>
         </div>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
       </main>
     </div>
   );
